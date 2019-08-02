@@ -7,6 +7,8 @@ Documentation will be completed using the GitHub wiki page. Documentation will b
 For example if I am determining what coordinate system to use I may call the page "Program: Research - Choosing a Coordinate System".
 Or if I am developing the program shell I may call the page "Program: Development - creating a program shell" and I may include a second page to give code examples called "Program: Code - creating a program shell". 
 
+Once the page is completed it should be added to the sidebar in the appropriate location based on the feature and chronological order. 
+
 ## What We Will Document: 
 We shall treat this documentation process as a methods section. Therefore anything we expect to include in the methods section of the report should be documented here in detail. We will summarise it for the report. We should also include enough detail on how we developed the program that if we were to pass it on to another project team next year they could continue development with no prior knowledge of our code. 
 
