@@ -1,4 +1,4 @@
-*[Home] 
+*[Home](https://github.com/Thoolium/holoBender/wiki/Home)
 *[Coding Standard] 
 *[Documentation Standard] 
 *[Github Guide and Standard] 
