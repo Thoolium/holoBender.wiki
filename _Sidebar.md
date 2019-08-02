@@ -1,7 +1,9 @@
-Home 
-Coding Standard 
-Documentation Standard 
-Github Guide and Standard 
-Program
-Program: Development
-Program: Code
+*[Home] 
+*[Coding Standard] 
+*[Documentation Standard] 
+*[Github Guide and Standard] 
+*[Program]
+ *[Development]
+  *[Creating the Program Shell]
+ *[Code]
+  *[Creating the Program Shell]
