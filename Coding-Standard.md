@@ -12,7 +12,7 @@
  * using namespace <your_namespace>;
  * 
  *
- * class MyClass            // set types to start with capitals
+ * class MyClass            // set types to start with capitals, aka Pascal Case naming convention
  * { 
  * }
  *
