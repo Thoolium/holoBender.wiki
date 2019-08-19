@@ -7,11 +7,15 @@
  * Requirements: C++ and Unity
  *
  *
- * #include <iostream>
+ * #include <ABCD>          // use <> for system includes
+ * #include "EFGH"          // use "" for including local files
  * using namespace <your_namespace>;
+ * 
+ *
  * class MyClass            // set types to start with capitals
  * { 
  * }
+ *
  *
  * int main()
  * {
@@ -20,6 +24,7 @@
  * return 0;
  * }
  *  
+ *
  * int myFunction()             // set function to do something
  * {
  * }
