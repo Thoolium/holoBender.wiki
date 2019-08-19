@@ -4,8 +4,6 @@
  * Author: Stephanie Batten, Johnathan Brady, Chew Cai Ern, Thomas Tonroe
  * Last Modified date: 19/08/2019
  * Requirements: C++ and Unity
- * 
- * Naming convention: CamelCase
  *
  *
  * include <iostream>
@@ -15,7 +13,7 @@
  *
  * int main()
  * {
- * variableName = (); // set functions and variables start with lower case
+ * variableName = (); // set functions and variables start with lower case, use camelCase naming convention
  * const int CONSTANT = 1; // set constants to all capital letters
  * return 0;
  * }
