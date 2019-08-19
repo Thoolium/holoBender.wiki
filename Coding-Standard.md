@@ -8,7 +8,7 @@
  *
  *
  * include <iostream>
- * using namespace std;
+ * using namespace <your_namespace>;
  * class MyClass            // set types to start with capitals
  * { 
  * }
