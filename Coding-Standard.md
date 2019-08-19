@@ -9,19 +9,19 @@
  *
  * include <iostream>
  * using namespace std;
- * class MyClass // set types to start with capitals
+ * class MyClass                // set types to start with capitals
  * 
  *
  * int main()
  * {
- * variableName = (); // set functions and variables start with lower case, use camelCase naming convention
- * const int CONSTANT = 1; // set constants to all capital letters
+ * variableName = ();           // set functions and variables start with lower case, use camelCase naming convention
+ * const int CONSTANT = 1;      // set constants to all capital letters
  * return 0;
  * }
  *  
  * int myFunc()
  * {
- * // set function to do something
+ *                              // set function to do something
  * }
  *
 */
