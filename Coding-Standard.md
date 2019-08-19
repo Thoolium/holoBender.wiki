@@ -20,7 +20,7 @@
  * int main()
  * {
  * variableName = ();       // set functions and variables start with lower case, use camelCase naming convention
- * const int CONSTANT = 1;  // set constants to all capital letters
+ * const int CONST = 1;  // set constants to all capital letters
  * return 0;
  * }
  *  
