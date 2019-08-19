@@ -1,20 +1,22 @@
 /**
  *  
  * Title: Repetitive Training for Intelectual Disability using Microsoft Hololens RMIT Project
- * "INSERT FILE NAME IN C++ HERE".sln
- *
- *
- * Update example telemetry data in real time 
  * 
  * Author: Stephanie Batten, Johnathan Brady, Chew Cai Ern, Thomas Tonroe
- * Last Modified date: 9/08/2019
+ * Last Modified date: 19/08/2019
+ * Requirements: C++ and Unity
  * 
- * Requirements: C++ and Unity 
+ * Naming Convention for variables: CamelCase
+ *
+ * using namespace std;
  * 
- * Usage: 
- * Include package in html using: <script
-src=""INSERT FILE NAME IN C++ HERE".sln"></script>
- * Install plugin using: openmct.install(RealtimeTelemetryPlugin());
- * 
+ * int main()
+ * {
+ *    variableName = (); //set variable name to camelCase naming convention 
+ * }
+ *  
+ * int myFunc()
+ * {
+ * }
  *
 */
